@@ -1,115 +1,44 @@
-# Hi there, I'm Mohammed Abdullah 👋
+# Hey, I'm Abdullah 👋
 
-**Mathematics @ Warwick | MSc Data Analytics | Machine Learning, AI & Data Science**
+**AI Engineer | Mathematician | Professional overthinker**
 
-I'm a Mathematics graduate from the University of Warwick with an MSc in Data Analytics, passionate about building AI systems, extracting insights from data, and using technology to help people learn and grow.
+I spent four years at the University of Warwick studying Mathematics and Data Analytics, only to discover that the most enjoyable part of technology is actually building things.
 
-My interests sit at the intersection of:
+These days, I build AI-powered software, obsess over system design and occasionally turn a perfectly reasonable afternoon task into an entirely new engineering project.
 
-* 🤖 Artificial Intelligence & Machine Learning
-* 📊 Data Science & Analytics
-* 🔐 AI Security & Privacy
-* 🎓 Educational Technology
-* 🏃 Sports Analytics & Performance
+## What I actually do
 
----
+I'm currently an AI Engineer at **OnePlusTwo**, where I've designed, built and deployed a commercial AI product from scratch.
 
-## 🔭 Current Focus
+I would love to show you what I've built. Unfortunately, my employer would probably appreciate it if their intellectual property remained theirs.
 
-* Exploring opportunities in **Data Science, AI, and Machine Learning**
-* Building practical end-to-end ML projects and expanding my GitHub portfolio
-* Developing **SimpliChef**, an AI-powered cooking education platform
-* Continuing research interests in trustworthy AI, privacy, and model security
-* Working toward an OSCP resit to strengthen my cybersecurity foundations
+What I can tell you is that I work across applied AI, software engineering, data systems, infrastructure and automation — essentially, wherever there's an interesting problem to solve.
 
----
+## What I'm building outside work
 
-## 🧠 Featured Projects
+| Project | The idea |
+|---|---|
+| [LearnByBuilding](https://github.com/abdullah12353/LearnByBuilding) | Teaching people technology by actually building things, rather than subjecting them to another 17-hour introductory course. |
+| Squash Intelligence | Combining computer vision, mathematics and my slightly unreasonable obsession with squash. |
+| Interactive Mathematics | Making abstract mathematics playable. Because surely we can do better than staring at a textbook. |
 
-### 🔐 White-Box Data Reconstruction in Trained ReLU Networks
+## My academic adventures
 
-MSc dissertation investigating provable privacy attacks on neural networks.
+- **[Neural Network Privacy](https://github.com/abdullah12353/MSc-DISS-privacy-attacks-relu-networks)** — Investigating whether neural networks accidentally remember things they shouldn't.
+- **[Protein Expression Prediction](https://github.com/abdullah12353/protein-expression-prediction)** — Mathematics meets machine learning meets biology.
+- **[NLP & Sentiment Classification](https://github.com/abdullah12353/twitter-sentiment-classification)** — Teaching computers to understand human emotions. Rather ambitious, considering humans struggle with that themselves.
 
-* Developed reconstruction algorithms for trained ReLU networks
-* Studied feature-learning and NTK training regimes
-* Implemented large-scale PyTorch experiments
-* Explored fundamental questions in AI privacy and model leakage
+## Things I enjoy working with
 
-### 🧬 Protein Expression Prediction
+Python, PyTorch, TypeScript, React, SQL, cloud infrastructure, LLMs, AI agents and whatever technology I inevitably discover at midnight and decide I absolutely must experiment with.
 
-Machine learning models for predicting protein expression from histology image features.
+## When I'm not engineering things
 
-* Feature engineering and dimensionality reduction
-* Random Forests, SVR and Neural Networks
-* PyTorch implementation and model evaluation
-* Biological data analysis and visualisation
+- Playing competitive squash.
+- Coaching and mentoring.
+- Starting increasingly ambitious side projects.
+- Wondering why I have so many side projects.
 
-### 💬 Twitter Sentiment Classification
+Ultimately, I love building, learning and helping other people realise what they're capable of.
 
-Comparative NLP study using classical machine learning and modern deep learning.
-
-* TF-IDF + SVM baselines
-* GloVe embeddings and LSTMs
-* Quantized BERT fine-tuning
-* SemEval 2017 sentiment analysis dataset
-
-### 🍽️ SimpliChef
-
-AI-powered cooking education platform focused on personalised learning and behavioural change.
-
-* Personalised recipe recommendations
-* Educational cooking guidance
-* Conversational AI concepts
-* Startup MVP development
-
----
-
-## 🌱 Currently Learning
-
-* Production-ready machine learning workflows
-* MLOps and model deployment
-* Data visualisation with Power BI and Tableau
-* AI agents and modern LLM systems
-* Advanced deep learning and generative AI
-
----
-
-## 🤝 Open to Collaborate On
-
-* Machine Learning & Data Science projects
-* AI for Education and EdTech
-* Sports analytics applications
-* Open-source Python projects
-* Research related to AI privacy, security and trustworthy AI
-
----
-
-## 💬 Ask Me About
-
-* Machine Learning and Data Science
-* AI Privacy and Security
-* Python, PyTorch and Scikit-Learn
-* Mathematics and Statistics
-* Squash training and coaching
-
----
-
-## 🏆 Beyond Tech
-
-When I'm not coding, you'll usually find me:
-
-* 🏸 Playing competitive squash
-* 📚 Reading about AI, psychology and self-improvement
-* ✏️ Sketching and creative projects
-* 🍳 Experimenting in the kitchen
-* 🎯 Coaching and mentoring others
-
----
-
-## 📫 Connect With Me
-
-* GitHub: https://github.com/abdullah12353
-* LinkedIn: *https://www.linkedin.com/in/mohammed-abdullah-aa1a61222/*
-* Website: https://simplichef.co.uk
-
-Thanks for stopping by — feel free to explore my projects and reach out if you'd like to collaborate.
+**[Come say hello on LinkedIn](https://www.linkedin.com/in/mohammed-abdullah-aa1a61222/).**
